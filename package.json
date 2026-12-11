@@ -1,0 +1,29 @@
+{
+  "name": "jokkmokks-biograf",
+  "version": "1.0.0",
+  "description": "Webbplats för Jokkmokks Biograf, utvecklad med HTML, Sass och JavaScript som en del av ett agilt grupprojekt med Scrum, Jira och GitHub.",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+     "build": "sass scss/main.scss css/main.css --no-source-map",
+    "watch": "sass --watch scss/main.scss:css/main.css --no-source-map"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Macfatty/jokkmokks-biograf.git"
+  },
+  "author": "",
+  "bugs": {
+    "url": "https://github.com/Macfatty/jokkmokks-biograf/issues"
+  },
+  "homepage": "https://github.com/Macfatty/jokkmokks-biograf#readme",
+  "private": true,
+  "engines": {
+    "node": "24.x",
+    "npm": "11.x"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}
