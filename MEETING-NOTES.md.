@@ -1,0 +1,67 @@
+# Mötesanteckningar
+
+## Uppstartsmöte, fredag 11 december 2026
+
+Viktigt att göra:
+- Alla skickar sitt användarnamn på GitHub till Ayuub (tech lead), så att han kan bjuda in oss till repot.
+
+
+Sekreterare: Elin
+Närvarande: [Sandra, Andreas, Elin, Ayuub]
+
+### Roller
+
+| Roll | Person |
+|---|---|
+| Scrum Master | Sandra |
+| Product Owner | Andreas |
+| Tech lead | Ayuub |
+| Sekreterare | Elin |
+
+
+**Scrum Master - rollbeskrivning**
+- Håller i mötena: Daily Scrum, Sprint Planning och planning poker.
+- Ser till att mötena börjar och slutar i tid.
+- Ser till att vi följer Scrum och våra egna regler.
+- Fångar upp det som hindrar någon och hjälper till att lösa det.
+- Skapar och sköter samarbetsytan i FigJam.
+
+**Product Owner - rollbeskrivning**
+- Håller ordning i Product Backlog, så att varje PBI är begriplig.
+- Bestämmer ordningen, med det viktigaste överst.
+- Svarar på frågor om vad en PBI innebär.
+- Säger till när en PBI uppfyller det som var tänkt.
+
+**Tech lead – rollbeskrivning**
+- Skapar git-repot, bjuder in alla och slår på GitHub Pages.
+- Sätter upp boilerplate och mappstruktur.
+- Ser till att reglerna för branch, pull request och formatering finns nedskrivna i repot.
+- Hjälper till vid krockar när kod ska mergas.
+- Generell överblick
+
+**Sekreterare - rollbeskrivning**
+- Skriver korta anteckningar från varje möte.
+- Lägger besluten i chatten och i repot samma dag.
+
+**Alla i gruppen**
+- Skapar minst 5 PBI och får minst 3 PBI till "done".
+- Granskar andras pull requests.
+- Deltar i Daily Scrum.
+- Meddelar förhinder i god tid.
+
+### Beslut
+
+**Former för samarbetet**
+- Daily Scrum hålls kl. 13.00 varje vardag, med start måndag 14 december.
+- Planning poker hålls torsdag 17 december kl. 13.15.
+- Möten börjar på utsatt tid, även om någon saknas.
+- De som är med på ett möte har mandat att fatta beslut. Gäller det en särskild fråga sätter vi en tidsram, så att alla hinner svara.
+- Anteckningar och beslut sparas i den här filen i repot.
+
+**Biografen**
+- Ort: Jokkmokk
+- Namn: Jokkmokks Biograf
+- Sitespråk: svenska
+
+**Teknik**
+- Vi använder Sass.
