@@ -79,7 +79,7 @@ Projektet är avsett att fungera på Windows, Linux, WSL och macOS. NVM är friv
 
 - [CONTRIBUTING.md](CONTRIBUTING.md) – Git-arbetsflöde och hur vi bidrar till projektet.
 - [RULES.md](RULES.md) – Gruppens gemensamma regler.
-- [Mötesanteckningar](docs/MEETING_NOTES.md) – Mötesprotokoll och beslut.
+- [Mötesanteckningar](docs/meetings/) – Mötesprotokoll och beslut.
 
 ## Arbetsmetod
 
