@@ -67,6 +67,40 @@ Närvarande: [Sandra, Andreas, Elin, Ayuub]
 - Vi använder Sass.
 
 
+
+
+
+
+## Daily, måndag 14 december 2026
+
+Sekreterare: Sandra
+Närvarande: Sandra, Andreas
+
+- Sandra delade skärm och gick igenom tavlan i FigJam.
+- Vi kontrollerade att åtkomsten till Jira-tavlan som Andreas har skapat fungerar.
+- Sandra visade ett förslag på planering för veckan.
+- Vi bestämde att ha ett möte kl. 14.30 för att rita WBS-trädet i FigJam.
+
+### Planering inför Sprint Planning
+
+**Måndag kl. 14.30**
+- Vi ritar WBS-trädet i FigJam och tar fram sajtens sidor och funktioner tillsammans. Varje person ska ha minst 5 deluppgifter, alltså minst 35 totalt.
+
+**Måndag eller enskilt mellan mötena**
+- Varje person lägger in sina 5 deluppgifter från WBS-trädet som PBI i Product Backlog i Jira, med tydlig titel, user story och acceptanskriterier. Alla ska stå som skapare av minst 5 kort var.
+
+**Onsdag, efter Daily Scrum**
+- Vi går igenom backloggen i Jira tillsammans, så att inga PBI är dubbletter. Andreas (Product Owner) sorterar det viktigaste överst inför planning poker.
+
+**Torsdag, planning poker efter Daily Scrum**
+- Vi går igenom de viktigaste korten uppifrån och ned i Jira och röstar fram story points tillsammans i FigJam.
+- Vi drar in de utvalda korten i sprinten, fördelar vem som kodar vilket kort och startar sprinten.
+
+
+
+
+
+
 ## Möte om WBS, måndag 14 december 2026
 
 Närvarande: Sandra, Elin, Andreas
