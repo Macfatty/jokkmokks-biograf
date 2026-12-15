@@ -1,6 +1,19 @@
-## Möte – ÅÅÅÅ-MM-DD
+# Mötesmall – Jokkmokks Biograf
 
-**Mötestyp:**
+## Instruktioner
+
+- Skapa en separat Markdown-fil för varje möte.
+- Spara filen i `docs/meetings/`.
+- Namnge filen enligt `YYYY-MM-DD-meeting-type.md`.
+- Utgå från mallen nedan.
+- Ta bort rubriker som inte är relevanta för mötet.
+- Följ dokumentationsstandarden i [RULES.md](../RULES.md).
+
+---
+
+# Mötestyp – ÅÅÅÅ-MM-DD
+
+**Tid:**
 
 **Närvarande:**
 
@@ -8,32 +21,30 @@
 
 **Sekreterare:**
 
-### Agenda
+## Agenda
 
 -
 
-### Diskussion
+## Diskussion
 
 -
 
-### Beslut
+## Beslut
 
 -
 
-### Hinder och problem
+## Hinder och problem
 
 -
 
-### Åtgärder
+## Åtgärder
 
 | Uppgift | Ansvarig | Deadline |
 |---|---|---|
 | | | |
 
-### Nästa möte
+## Nästa möte
 
 **Datum:**
 
 **Tid:**
-
----

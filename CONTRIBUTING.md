@@ -156,4 +156,4 @@ Skriv inte över någon annans kod utan att förstå ändringarna. Kontakta Tech
 
 - [README.md](README.md)
 - [RULES.md](RULES.md)
-- [Mötesanteckningar](docs/MEETING_NOTES.md)
+- [Mötesanteckningar](docs/meetings/)

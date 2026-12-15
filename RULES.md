@@ -23,7 +23,7 @@
 - Möten börjar på utsatt tid även om någon saknas.
 - Närvarande gruppmedlemmar har mandat att fatta beslut.
 - Vid särskilda frågor sätts en tidsram så att alla hinner svara.
-- Mötesanteckningar och beslut sparas i `docs/MEETING_NOTES.md`.
+- Mötesanteckningar och beslut sparas i `docs/meetings/`.
 
 ## 4. Teknisk standard
 
@@ -83,3 +83,24 @@ Vi använder GitHub Flow och följer arbetsflödet som dokumenteras i [CONTRIBUT
 ## 10. Ändringar av regler
 
 Reglerna kan uppdateras under projektets gång efter gemensamma beslut. Ändringar ska dokumenteras och kommuniceras till samtliga gruppmedlemmar.
+
+## 11. Dokumentationsstandard
+
+- All projektdokumentation skrivs i Markdown (.md).
+- Dokumentationen skrivs på svenska.
+- Filnamn skrivs på engelska.
+- Projektdokumentation placeras i mappen `docs/`.
+- Mötesprotokoll placeras i `docs/meetings/`.
+- Varje möte dokumenteras i en separat fil.
+- Mötesprotokoll namnges enligt standarden `YYYY-MM-DD-meeting-type.md`.
+- Mötesmallen i `docs/MEETING_TEMPLATE.md` används som stöd.
+- Befintliga mötesprotokoll ska bevaras.
+- Ändringar i dokumentationen följer GitHub Flow.
+- Känsliga uppgifter får inte förekomma i dokumentationen.
+
+### Exempel på filnamn
+
+- `2026-12-11-kickoff.md`
+- `2026-12-14-daily.md`
+- `2026-12-14-wbs.md`
+- `2026-12-17-planning-poker.md`
