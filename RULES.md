@@ -60,9 +60,14 @@
 
 ## 6. Kodformatering
 
-- Behöver diskuteras på nästa möte
+- Använd LF som radslut på alla plattformar. Prettier och `.gitattributes` använder samma inställning för textfiler.
+
+- Använd projektets lokala Prettier med inställningarna i `.prettierrc`.
+- Använd fyra mellanslag i HTML och två i övriga filer. Prettier använder dubbla citattecken och semikolon i JavaScript.
+- Kör `npm run format:check` före en pull request.
 
 ## 7. Tillgänglighet och responsivitet
+
 - följande är endast ett utkast av exempel.
 - Webbplatsen ska fungera på mobil, surfplatta och desktop.
 - Text ska vara läsbar och ha tillräcklig kontrast mot bakgrunden.

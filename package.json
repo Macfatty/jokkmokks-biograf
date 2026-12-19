@@ -6,8 +6,10 @@
     "doc": "docs"
   },
   "scripts": {
-     "build": "sass scss/main.scss css/main.css --no-source-map",
-    "watch": "sass --watch scss/main.scss:css/main.css --no-source-map"
+    "build": "sass scss/main.scss css/main.css --no-source-map",
+    "watch": "sass --watch scss/main.scss:css/main.css --no-source-map",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "repository": {
     "type": "git",
@@ -24,6 +26,7 @@
     "npm": "11.x"
   },
   "devDependencies": {
+    "prettier": "3.10.3",
     "sass": "^1.109.0"
   }
 }
