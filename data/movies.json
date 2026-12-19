@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "title": "Nalle-Birk och det lilla jätteäventyret",
+    "description": "Den nyfikne björnen Nalle-Birk och hans vänner krymper till en myras storlek och upptäcker en helt ny värld bland skogens småkryp och jättesvampar.",
+    "genre": "Barn",
+    "category": "film",
+    "subCategory": null,
+    "intermission": null,
+    "length": 65,
+    "ageLimit": "Barntillåten",
+    "language": "Svenskt tal",
+    "poster": "../assets/Nalle-Birk.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2026-12-04",
+    "showtimes": [
+      { "date": "2026-12-20", "time": "13:00", "salon": "Salong 2" },
+      { "date": "2026-12-26", "time": "11:00", "salon": "Salong 2" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Ville Stubb - Jul i Gamla stan",
+    "description": "Ville Stubb och hans vän Smulan förbereder sig inför julen, men den busige katten Svante och hans gäng har helt andra planer.",
+    "genre": "Barn",
+    "category": "film",
+    "subCategory": null,
+    "intermission": null,
+    "length": 72,
+    "ageLimit": "Barntillåten",
+    "language": "Lulesamiskt tal",
+    "poster": "../assets/Ville Stubb.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2026-12-18",
+    "showtimes": [
+      { "date": "2026-12-22", "time": "13:00", "salon": "Salong 2" },
+      { "date": "2026-12-27", "time": "15:00", "salon": "Salong 2" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Leo - Uppdrag: Jul",
+    "description": "När familjens julresa tar en oväntad vändning hamnar Leo i en kapplöpning mot klockan för att hinna lämna över en viktig julklapp innan kärleken och vänskapen ställs på spel.",
+    "genre": "Barn",
+    "category": "film",
+    "subCategory": null,
+    "intermission": null,
+    "length": 88,
+    "ageLimit": "Från 7 år",
+    "language": "Svenskt tal",
+    "poster": "../assets/Leo.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2026-12-21",
+    "showtimes": [
+      { "date": "2026-12-28", "time": "17:30", "salon": "Salong 2" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Nils och den magiska norrskensrenen",
+    "description": "När en liten vit renkalv kommer bort från hjorden ger sig tioåriga Nils ut på skidor genom vinterfjällen för att hjälpa sin nya vän hem.",
+    "genre": "Barn",
+    "category": "film",
+    "subCategory": null,
+    "intermission": null,
+    "length": 82,
+    "ageLimit": "Från 7 år",
+    "language": "Lulesamiskt tal",
+    "poster": "../assets/Nils.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2026-12-18",
+    "showtimes": [
+      { "date": "2026-12-23", "time": "16:00", "salon": "Salong 2" },
+      { "date": "2026-12-29", "time": "15:00", "salon": "Salong 2" }
+    ]
+  }
+]
