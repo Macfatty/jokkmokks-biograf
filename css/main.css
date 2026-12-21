@@ -1,1 +1,59 @@
+.tickets-page {
+  background-color: #0b1219;
+  color: #ededef;
+  font-family: "Roboto", Arial, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
 
+.prices {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.prices__title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 2rem;
+  color: #ededef;
+}
+.prices__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.5rem;
+}
+.prices__card {
+  background-color: #1b2836;
+  border: 1px solid #2a3a4a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: #ededef;
+}
+.prices__card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+}
+.prices__amount {
+  color: #e5cd9a;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+}
+.prices__description {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+.prices__conditions {
+  color: #94a3b8;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 1rem 0 0;
+}
+.prices__card--offer {
+  grid-column: 1/-1;
+  border: 2px solid #e5cd9a;
+  text-align: center;
+  padding: 2rem;
+}
