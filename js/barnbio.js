@@ -39,7 +39,7 @@ function renderMovies(movies) {
             class="movie-card__poster"
             src="${movie.poster}"
             alt="Filmaffisch för ${movie.title}"
-            onerror="this.src='https://placehold.co{encodeURIComponent(movie.title)}'"
+            onerror="this.onerror=null; this.src='https://placehold.co/400x600?text=${encodeURIComponent(movie.title)}'"
           >
           <div class="movie-card__content">
             <div class="movie-card__badges">
