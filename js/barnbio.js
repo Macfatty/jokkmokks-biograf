@@ -14,8 +14,7 @@ async function fetchKidsMovies() {
     kidsMovies = allMovies.filter((movie) => movie.genre === "Barn");
     renderMovies(kidsMovies);
   } catch (error) {
-    movieListContainer.innerHTML =
-      "<p>Det gick inte att ladda barnfilmerna just nu.</p>";
+    movieListContainer.innerHTML = "<p>Det gick inte att ladda barnfilmerna just nu.</p>";
     console.error(error);
   }
 }
@@ -23,8 +22,7 @@ async function fetchKidsMovies() {
 // Renderar filmkorten i DOM
 function renderMovies(movies) {
   if (movies.length === 0) {
-    movieListContainer.innerHTML =
-      "<p>Inga barnfilmer matchar valt filter.</p>";
+    movieListContainer.innerHTML = "<p>Inga barnfilmer matchar valt filter.</p>";
     return;
   }
 
@@ -77,8 +75,7 @@ function handleFilterClick(event) {
   }
 
   const filteredMovies = kidsMovies.filter(
-    (movie) =>
-      movie.ageLimit === selectedFilter || movie.language === selectedFilter,
+    (movie) => movie.ageLimit === selectedFilter || movie.language === selectedFilter,
   );
   renderMovies(filteredMovies);
 }

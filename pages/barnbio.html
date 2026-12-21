@@ -1,74 +1,66 @@
 <!doctype html>
 <html lang="sv">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../css/main.css" />
-    <script src="../js/main.js" defer></script>
-    <script src="../js/barnbio.js" defer></script>
-    <title>Barnbio - Jokkmokks Biograf</title>
-  </head>
-  <body>
-    <header>
-      <h1>Jokkmokks Biograf</h1>
-    </header>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="../css/main.css" />
+        <script src="../js/main.js" defer></script>
+        <script src="../js/barnbio.js" defer></script>
+        <title>Barnbio - Jokkmokks Biograf</title>
+    </head>
+    <body>
+        <header>
+            <h1>Jokkmokks Biograf</h1>
+        </header>
 
-    <main class="barnbio">
-      <section class="barnbio__hero">
-        <div class="barnbio__header">
-          <div>
-            <h2 class="barnbio__title">Barnbio</h2>
-            <p class="barnbio__intro">
-              Upptäck magiska filmupplevelser för hela familjen i vår barnsalong
-              – med både svenskt och lulesamiskt tal.
-            </p>
-          </div>
-          <a
-            href="../index.html"
-            class="btn btn-secondary barnbio__close"
-            aria-label="Stäng och gå tillbaka till startsidan"
-            >&larr; Tillbaka</a
-          >
-        </div>
-      </section>
+        <main class="barnbio">
+            <section class="barnbio__hero">
+                <div class="barnbio__header">
+                    <div>
+                        <h2 class="barnbio__title">Barnbio</h2>
+                        <p class="barnbio__intro">
+                            Upptäck magiska filmupplevelser för hela familjen i vår barnsalong – med
+                            både svenskt och lulesamiskt tal.
+                        </p>
+                    </div>
+                    <a
+                        href="../index.html"
+                        class="btn btn-secondary barnbio__close"
+                        aria-label="Stäng och gå tillbaka till startsidan"
+                        >&larr; Tillbaka</a
+                    >
+                </div>
+            </section>
 
-      <section class="filter-bar" aria-label="Filtrera barnfilmer">
-        <button
-          type="button"
-          class="filter-bar__tag filter-bar__tag--active"
-          data-filter="all"
-        >
-          Alla
-        </button>
-        <button
-          type="button"
-          class="filter-bar__tag"
-          data-filter="Barntillåten"
-        >
-          Barntillåten
-        </button>
-        <button type="button" class="filter-bar__tag" data-filter="Från 7 år">
-          Från 7 år
-        </button>
-        <button type="button" class="filter-bar__tag" data-filter="Svenskt tal">
-          Svenskt tal
-        </button>
-        <button
-          type="button"
-          class="filter-bar__tag"
-          data-filter="Lulesamiskt tal"
-        >
-          Lulesamiskt tal
-        </button>
-      </section>
+            <section class="filter-bar" aria-label="Filtrera barnfilmer">
+                <button
+                    type="button"
+                    class="filter-bar__tag filter-bar__tag--active"
+                    data-filter="all"
+                >
+                    Alla
+                </button>
+                <button type="button" class="filter-bar__tag" data-filter="Barntillåten">
+                    Barntillåten
+                </button>
+                <button type="button" class="filter-bar__tag" data-filter="Från 7 år">
+                    Från 7 år
+                </button>
+                <button type="button" class="filter-bar__tag" data-filter="Svenskt tal">
+                    Svenskt tal
+                </button>
+                <button type="button" class="filter-bar__tag" data-filter="Lulesamiskt tal">
+                    Lulesamiskt tal
+                </button>
+            </section>
 
-      <section class="movie-grid" id="kids-movie-list" aria-live="polite">
-        <!-- Filmkort renderas här via JavaScript -->
-      </section>
-    </main>
+            <section class="movie-grid" id="kids-movie-list" aria-live="polite">
+                <!-- Filmkort renderas här via JavaScript -->
+            </section>
+        </main>
 
-    <footer>
-      <p>&copy; 2026 Jokkmokks Biograf</p>
-    </footer>
-  </body>
+        <footer>
+            <p>&copy; 2026 Jokkmokks Biograf</p>
+        </footer>
+    </body>
 </html>
