@@ -1,1 +1,194 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  background: #0b1219;
+  color: #ededef;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1 {
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.15;
+}
+
+h2 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+h3 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 20px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.btn:focus-visible {
+  outline: 2px solid #e5cd9a;
+  outline-offset: 3px;
+}
+.btn-primary {
+  background: #e5cd9a;
+  border: 1px solid #e5cd9a;
+  color: #0b1219;
+}
+.btn-primary:hover {
+  background: #f2e0b6;
+  border-color: #f2e0b6;
+}
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #e5cd9a;
+  color: #e5cd9a;
+}
+.btn-secondary:hover {
+  background: #e5cd9a;
+  color: #0b1219;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.5rem;
+}
+
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  background: #1b2836;
+  border: 1px solid #2a3a4a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.movie-card__poster {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  background: #0b1219;
+}
+.movie-card__content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 1.25rem;
+}
+.movie-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+.movie-card__badge {
+  padding: 0.25rem 0.6rem;
+  background: #0b1219;
+  border: 1px solid #2a3a4a;
+  border-radius: 4px;
+  color: #e5cd9a;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.movie-card__title {
+  margin: 0 0 0.5rem;
+}
+.movie-card__meta {
+  margin: 0 0 0.75rem;
+  color: #94a3b8;
+  font-size: 0.875rem;
+}
+.movie-card__description {
+  margin: 0 0 1.25rem;
+  flex-grow: 1;
+}
+.movie-card__actions {
+  margin-top: auto;
+}
+.movie-card__actions .btn {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.barnbio {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.barnbio__hero {
+  margin-bottom: 2rem;
+}
+.barnbio__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.barnbio__title {
+  margin: 0 0 0.5rem;
+}
+.barnbio__intro {
+  margin: 0;
+  color: #94a3b8;
+}
+.barnbio__close {
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+.filter-bar__tag {
+  min-height: 44px;
+  padding: 0 1.25rem;
+  background: #1b2836;
+  border: 1px solid #2a3a4a;
+  border-radius: 6px;
+  color: #ededef;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.filter-bar__tag:hover {
+  border-color: #e5cd9a;
+}
+.filter-bar__tag:focus-visible {
+  outline: 2px solid #e5cd9a;
+  outline-offset: 2px;
+}
+.filter-bar__tag--active {
+  background: #e5cd9a;
+  border-color: #e5cd9a;
+  color: #0b1219;
+  font-weight: 700;
+}
