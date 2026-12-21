@@ -72,66 +72,6 @@ h3 {
   color: #0b1219;
 }
 
-.barnbio {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 2rem 1rem;
-}
-.barnbio__hero {
-  margin-bottom: 2rem;
-}
-.barnbio__header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 1rem;
-}
-.barnbio__title {
-  margin: 0 0 0.5rem;
-}
-.barnbio__intro {
-  margin: 0;
-  color: #94a3b8;
-}
-.barnbio__close {
-  border-radius: 6px;
-  white-space: nowrap;
-}
-
-.filter-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-bottom: 2rem;
-}
-.filter-bar__tag {
-  min-height: 44px;
-  padding: 0 1.25rem;
-  background: #1b2836;
-  border: 1px solid #2a3a4a;
-  border-radius: 6px;
-  color: #ededef;
-  font-family: inherit;
-  font-size: 0.95rem;
-  font-weight: 500;
-  cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
-}
-.filter-bar__tag:hover {
-  border-color: #e5cd9a;
-}
-.filter-bar__tag:focus-visible {
-  outline: 2px solid #e5cd9a;
-  outline-offset: 2px;
-}
-.filter-bar__tag--active {
-  background: #e5cd9a;
-  border-color: #e5cd9a;
-  color: #0b1219;
-  font-weight: 700;
-}
-
 .movie-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
@@ -191,4 +131,64 @@ h3 {
 .movie-card__actions .btn {
   width: 100%;
   border-radius: 6px;
+}
+
+.barnbio {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.barnbio__hero {
+  margin-bottom: 2rem;
+}
+.barnbio__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.barnbio__title {
+  margin: 0 0 0.5rem;
+}
+.barnbio__intro {
+  margin: 0;
+  color: #94a3b8;
+}
+.barnbio__close {
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+.filter-bar__tag {
+  min-height: 44px;
+  padding: 0 1.25rem;
+  background: #1b2836;
+  border: 1px solid #2a3a4a;
+  border-radius: 6px;
+  color: #ededef;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.filter-bar__tag:hover {
+  border-color: #e5cd9a;
+}
+.filter-bar__tag:focus-visible {
+  outline: 2px solid #e5cd9a;
+  outline-offset: 2px;
+}
+.filter-bar__tag--active {
+  background: #e5cd9a;
+  border-color: #e5cd9a;
+  color: #0b1219;
+  font-weight: 700;
 }
