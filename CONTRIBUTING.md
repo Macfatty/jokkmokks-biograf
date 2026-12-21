@@ -28,6 +28,10 @@ Skapa en separat branch för ditt PBI.
 - Kontrollera att webbplatsens befintliga funktioner fortfarande fungerar.
 - Kompilera Sass om du har gjort ändringar i SCSS.
 
+Spara textfiler med LF även i Windows. Kör `npm run format:check` innan du gör en commit. Om kontrollen hittar avvikelser kan du köra `npm run format` och sedan granska ändringarna med `git diff`. Kommandot formaterar hela projektet. För en enskild fil kan du använda exempelvis `npx prettier --write index.html`.
+
+Prettier hoppar över genererad CSS i `css/`, npm:s låsfil, mötesprotokoll och Sass-exemplen i `docs/style-guide.md` enligt `.prettierignore`. GitHub Actions kör samma kontroll för pull requests mot `main`.
+
 ### 4. Commit och push
 
 Kontrollera dina ändringar:
@@ -76,12 +80,13 @@ När en pull request är godkänd och eventuella kommentarer har hanterats kan d
 
 ## Namngivning av branches
 
-| Prefix | Användning |
-|---|---|
-| `feature/` | Nya funktioner |
-| `fix/` | Buggar och korrigeringar |
-| `docs/` | Dokumentation |
-| `setup/` | Teknisk konfiguration |
+| Prefix     | Användning                           |
+| ---------- | ------------------------------------ |
+| `feature/` | Nya funktioner                       |
+| `fix/`     | Buggar och korrigeringar             |
+| `docs/`    | Dokumentation                        |
+| `setup/`   | Teknisk konfiguration                |
+| `chore/`   | Underhåll, utvecklingsverktyg och CI |
 
 Inkludera Jira-kortets ID i branchens namn när arbetet tillhör ett PBI.
 
@@ -99,15 +104,15 @@ ID används här som exempel på en Jira-projektnyckel.
 
 Vi använder korta och beskrivande commit-meddelanden.
 
-| Prefix | Användning |
-|---|---|
-| `feat:` | Ny funktion |
-| `fix:` | Korrigering av ett fel |
-| `docs:` | Dokumentation |
-| `style:` | Kodformatering utan ändrad funktionalitet |
-| `refactor:` | Omstrukturering av befintlig kod |
-| `test:` | Tester |
-| `chore:` | Underhåll och teknisk konfiguration |
+| Prefix      | Användning                                |
+| ----------- | ----------------------------------------- |
+| `feat:`     | Ny funktion                               |
+| `fix:`      | Korrigering av ett fel                    |
+| `docs:`     | Dokumentation                             |
+| `style:`    | Kodformatering utan ändrad funktionalitet |
+| `refactor:` | Omstrukturering av befintlig kod          |
+| `test:`     | Tester                                    |
+| `chore:`    | Underhåll och teknisk konfiguration       |
 
 Exempel:
 

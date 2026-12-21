@@ -40,8 +40,8 @@
 ## Åtgärder
 
 | Uppgift | Ansvarig | Deadline |
-|---|---|---|
-| | | |
+| ------- | -------- | -------- |
+|         |          |          |
 
 ## Nästa möte
 
