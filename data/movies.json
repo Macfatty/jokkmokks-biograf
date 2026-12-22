@@ -75,5 +75,96 @@
       { "date": "2026-12-23", "time": "16:00", "salon": "Salong 2" },
       { "date": "2026-12-29", "time": "15:00", "salon": "Salong 2" }
     ]
+  },
+  {
+    "id": 5,
+    "title": "Kärlek på Jokkmokks lasarett",
+    "description": "När Bengt-Ove återvänder till Jokkmokk efter en längre tids frånvaro uppstår många komplikationer, bland annat möter han sin gamla gymnasiekärlek, överläkaren Britt-Marie.",
+    "genre": "Drama",
+    "category": "film",
+    "subCategory": null,
+    "intermission": null,
+    "length": 112,
+    "ageLimit": "Från 11 år",
+    "language": "Svenskt tal",
+    "poster": "../assets/karlek-pa-jokkmokks-lasarett.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2026-12-11",
+    "showtimes": [
+      { "date": "2026-12-22", "time": "18:30", "salon": "Salong 1" },
+      { "date": "2026-12-28", "time": "19:00", "salon": "Salong 1" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Synergi i Jokkmokk",
+    "description": "Konsulten Mats anländer för att ”effektivisera renägandet” med agila metoder. Med ett 40-sidigt PowerPoint-däck och noll lokalkännedom inför han dagliga standup-möten i minus 25 grader.",
+    "genre": "Komedi",
+    "category": "film",
+    "subCategory": null,
+    "intermission": null,
+    "length": 98,
+    "ageLimit": "Från 7 år",
+    "language": "Svenskt tal",
+    "poster": "../assets/synergi-i-jokkmokk.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2026-12-18",
+    "showtimes": [
+      { "date": "2026-12-23", "time": "20:00", "salon": "Salong 1" },
+      { "date": "2026-12-29", "time": "18:00", "salon": "Salong 3" }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Jokkmokk: Enligt protokoll",
+    "description": "Kommunens nya mellanchef vill lösa bristen på parkeringsplatser genom att tillsätta en styrgrupp som ska ta fram en vision för en framtida utredning. En byråkratisk komedi om ändlösa kaffepauser.",
+    "genre": "Komedi",
+    "category": "film",
+    "subCategory": null,
+    "intermission": null,
+    "length": 104,
+    "ageLimit": "Från 7 år",
+    "language": "Svenskt tal",
+    "poster": "../assets/jokkmokk-enligt-protokoll.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2026-12-21",
+    "showtimes": [{ "date": "2026-12-30", "time": "17:00", "salon": "Salong 3" }]
+  },
+  {
+    "id": 8,
+    "title": "Sista kvartalet i Jokkmokk",
+    "description": "Försäljningschefen Thomas ska sälja begagnade snöslungor mitt i juli för att rädda kvartalsrapporten, med hjälp av en cynisk IT-tekniker och en praktikant som är farligt nära att förstå affärer.",
+    "genre": "Komedi",
+    "category": "film",
+    "subCategory": null,
+    "intermission": null,
+    "length": 101,
+    "ageLimit": "Från 7 år",
+    "language": "Svenskt tal",
+    "poster": "../assets/sista-kvartalet-i-jokkmokk.jpg",
+    "trailer": "https://youtube.com",
+    "status": "kommande",
+    "premiere": "2027-01-15",
+    "showtimes": []
+  },
+  {
+    "id": 9,
+    "title": "Outsourcing Jokkmokk",
+    "description": "Ett Stockholmsföretag flyttar sin kundtjänst till en nedlagd sporthall i Jokkmokk. Mellan trasiga skrivare och en chef som talar i floskler kämpar personalen för att slippa teambuilding i bastun.",
+    "genre": "Komedi",
+    "category": "film",
+    "subCategory": null,
+    "intermission": null,
+    "length": 95,
+    "ageLimit": "Från 11 år",
+    "language": "Svenskt tal",
+    "poster": "../assets/outsourcing-jokkmokk.jpg",
+    "trailer": "https://youtube.com",
+    "status": "kommande",
+    "premiere": "2027-02-05",
+    "showtimes": []
   }
 ]
