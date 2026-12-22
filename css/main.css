@@ -254,3 +254,54 @@ h3 {
   color: #0b1219;
   font-weight: 700;
 }
+
+.kids-info {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid #2a3a4a;
+}
+.kids-info__title {
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 1.5rem;
+  color: #ededef;
+}
+.kids-info__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.5rem;
+}
+.kids-info__card {
+  background-color: #1b2836;
+  border: 1px solid #2a3a4a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.kids-info__icon {
+  width: auto;
+  height: 2.5rem;
+  align-self: flex-start;
+  object-fit: contain;
+}
+.kids-info__icon--wide {
+  height: 2.1rem;
+  margin-top: 0.2rem;
+  margin-bottom: 0.2rem;
+}
+.kids-info__card-title {
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin: 0;
+  color: #ededef;
+}
+.kids-info__text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  color: #94a3b8;
+}
