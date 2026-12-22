@@ -192,3 +192,63 @@ h3 {
   color: #0b1219;
   font-weight: 700;
 }
+
+.movie-selection {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.movie-selection__title {
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  margin-bottom: 1rem;
+}
+.movie-selection__intro {
+  margin-bottom: 2rem;
+  color: #94a3b8;
+}
+.movie-selection .movie-card__content .btn {
+  margin-top: auto;
+}
+.movie-selection__summary {
+  margin-top: 2rem;
+  text-align: center;
+}
+.movie-selection__summary p {
+  color: #e5cd9a;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.movie-selection .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#showtime-selection {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  background-color: #1b2836;
+  border-radius: 8px;
+  text-align: center;
+}
+#showtime-selection h2 {
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  margin-bottom: 1rem;
+}
+#showtime-selection p {
+  color: #e5cd9a;
+  margin-bottom: 1rem;
+}
+#showtime-selection label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+#showtime-selection select {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #0b1219;
+  color: #ededef;
+  border: 1px solid #2a3a4a;
+  border-radius: 6px;
+  font-family: "Roboto", sans-serif;
+}
