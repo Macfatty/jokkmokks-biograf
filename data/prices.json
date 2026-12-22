@@ -1,0 +1,38 @@
+{
+  "currency": "SEK",
+  "tickets": [
+    {
+      "id": "adult",
+      "name": "Vuxen",
+      "price": 150,
+      "description": "Ordinarie biljettpris."
+    },
+    {
+      "id": "child",
+      "name": "Barn",
+      "price": 100,
+      "description": "Gäller för barn till och med 12 år."
+    },
+    {
+      "id": "student",
+      "name": "Student",
+      "price": 120,
+      "description": "Gäller mot uppvisande av giltigt studentkort."
+    },
+    {
+      "id": "senior",
+      "name": "Pensionär",
+      "price": 110,
+      "description": "Gäller för personer som är 65 år eller äldre."
+    }
+  ],
+  "offers": [
+    {
+      "id": "family",
+      "name": "Familjeerbjudande",
+      "price": 400,
+      "description": "Två vuxna och två barn till och med 12 år.",
+      "conditions": "Gäller vid bokning av samma film och visning."
+    }
+  ]
+}
