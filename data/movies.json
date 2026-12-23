@@ -170,7 +170,7 @@
   {
     "id": 10,
     "title": "Barnvagnsbio: Kärlek på Jokkmokks lasarett",
-    "description": "Biovisning för föräldralediga i vår barnanpassade salong. Vi visar ordinarie vuxenfilm på dagtid med dämpad belysning, lägre ljudnivå och plats för barnvagn eller amning.",
+    "description": "Beskrivningen av filmen kommer inom kort..",
     "genre": "Drama",
     "category": "evenemang",
     "subCategory": "Barnvagnsbio",
@@ -187,8 +187,7 @@
   {
     "id": 11,
     "title": "Ringen över Kebnekaise – Extended Maraton",
-    "description": "Alla tre filmerna om den unge vandraren Frode och hans gråskäggige fjällguide som måste trotsa vinterstormarna genom Lappland för att förstöra en mäktig guldring i Kebnekaises glödande krater. Visas i förlängda versioner med pauser för fika och renklämma.",
-    "genre": "Fantasy",
+    "description": "Alla tre filmerna om den unge vandraren Frode och hans gråskäggige fjällguide som måste trotsa vinterstormarna genom Lappland för att förstöra en mäktig guldring i Kebnekaises glödande krater.",
     "category": "evenemang",
     "subCategory": "Filmmaraton",
     "intermission": "Två pauser à 30 min",
@@ -204,7 +203,7 @@
   {
     "id": 12,
     "title": "Jokkmokk 1942",
-    "description": "På ett dimmigt järnvägskafé i norr driver Rickard ett hemligt tillhåll under brinnande krig, tills hans gamla kärlek Elsa kliver in genom dörren och ber om hjälp att smuggla ett par oersättliga pälsmössor över gränsen. En tidlös svartvit klassiker i nyrestaurerad kopia.",
+    "description": "På ett dimmigt järnvägskafé i norr driver Rickard ett hemligt tillhåll under brinnande krig, tills hans gamla kärlek Elsa kliver in genom dörren och ber om hjälp att smuggla ett par oersättliga pälsmössor över gränsen.",
     "genre": "Drama",
     "category": "evenemang",
     "subCategory": "Klassiker",
@@ -221,7 +220,7 @@
   {
     "id": 13,
     "title": "80-talskväll: Tillbaka till 1985",
-    "description": "När tonåringen Martin råkar köra sin excentriske farbrors ombyggda Volvo 240 i 88 kilometer i timmen slungas han rakt tillbaka till 1985 och måste se till att hans föräldrar blir kära på skolbalen. Vi värmer upp i foajén med 80-talsmusik och retroquiz!",
+    "description": "När tonåringen Martin råkar köra sin excentriske farbrors ombyggda Volvo 240 i 88 kilometer i timmen slungas han rakt tillbaka till 1985 och måste se till att hans föräldrar blir kära på skolbalen.",
     "genre": "Sci-Fi",
     "category": "evenemang",
     "subCategory": "Temakvällar",
