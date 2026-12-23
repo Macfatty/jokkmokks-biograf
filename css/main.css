@@ -364,3 +364,37 @@ h3 {
   border-radius: 6px;
   font-family: "Roboto", sans-serif;
 }
+
+.evenemang {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.evenemang__hero {
+  margin-bottom: 2rem;
+}
+.evenemang__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+.evenemang__title {
+  margin: 0 0 0.5rem;
+}
+.evenemang__intro {
+  margin: 0;
+  color: #94a3b8;
+  max-width: 65ch;
+}
+.evenemang__close {
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.evenemang .movie-card__poster {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  display: block;
+}
