@@ -1,0 +1,41 @@
+@use "../base/variables" as *;
+
+.evenemang {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+
+  &__hero {
+    margin-bottom: 2rem;
+  }
+
+  &__header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  &__title {
+    margin: 0 0 0.5rem;
+  }
+
+  &__intro {
+    margin: 0;
+    color: $color-text-secondary;
+    max-width: 65ch;
+  }
+
+  &__close {
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+
+  .movie-card__poster {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    display: block;
+  }
+}
