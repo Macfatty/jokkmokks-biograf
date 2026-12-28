@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Evenemangsdetaljer – Jokkmokks Biograf</title>
+        <link rel="stylesheet" href="../css/main.css" />
+    </head>
+    <body>
+        <main class="event-detail">
+            <div class="event-detail__top">
+                <a href="evenemang.html" class="btn btn-secondary event-detail__back-btn"
+                    >&larr; Tillbaka</a
+                >
+            </div>
+
+            <article id="event-detail-content" class="event-detail__content"></article>
+
+            <section class="ticket-banner" aria-labelledby="ticket-banner-heading">
+                <img
+                    class="ticket-banner__image"
+                    src="../assets/biljetter.jpg"
+                    alt="Biljettkassan i Jokkmokks Biografs foajé"
+                    onerror="
+                        this.onerror = null;
+                        this.src = [
+                            'https://placehold.co',
+                            '600x400',
+                            '1b2836',
+                            'e5cd9a?text=Biljettkassa',
+                        ].join('/');
+                    "
+                />
+                <div class="ticket-banner__body">
+                    <h2 id="ticket-banner-heading" class="ticket-banner__title">Biljettköp</h2>
+                    <p class="ticket-banner__text">Biljetter köps i biografens kassa på plats</p>
+                    <a href="oppettider.html" class="btn btn-primary">Se biografens öppettider</a>
+                </div>
+            </section>
+        </main>
+
+        <script src="../js/evenemang-detaljer.js"></script>
+    </body>
+</html>
