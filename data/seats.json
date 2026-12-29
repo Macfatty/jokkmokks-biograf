@@ -1,0 +1,35 @@
+{
+  "salons": [
+    {
+      "name": "Salong 1",
+      "rows": 8,
+      "seatsPerRow": 10
+    },
+    {
+      "name": "Salong 2",
+      "rows": 6,
+      "seatsPerRow": 8
+    },
+    {
+      "name": "Salong 3",
+      "rows": 5,
+      "seatsPerRow": 6
+    }
+  ],
+  "occupiedSeats": [
+    {
+      "movieId": 6,
+      "date": "2026-12-29",
+      "time": "18:00",
+      "salon": "Salong 3",
+      "seats": ["A2", "B3", "B4", "D5"]
+    },
+    {
+      "movieId": 7,
+      "date": "2026-12-30",
+      "time": "17:00",
+      "salon": "Salong 3",
+      "seats": ["A1", "A2", "C3", "D4", "E6"]
+    }
+  ]
+}
