@@ -51,7 +51,7 @@ function renderEvents(eventList) {
             <p class="movie-card__meta">${item.length} min &bull; ${nextShowtime}</p>
             <p class="movie-card__description">${item.description}</p>
             <div class="movie-card__actions">
-              <a href="#" class="btn btn-primary">Visa detaljer</a>
+              <a href="evenemang-detaljer.html?id=${item.id}" class="btn btn-primary">Visa detaljer</a>
             </div>
           </div>
         </article>
