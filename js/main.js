@@ -50,7 +50,7 @@ function renderHeader() {
   const toggleButton = document.querySelector(".site-header__toggle");
   const nav = document.querySelector(".site-header__nav");
 
-  // Öppnar och stänger menyn på smala skärmar
+
   toggleButton.addEventListener("click", function () {
     nav.classList.toggle("site-header__nav--open");
 
@@ -62,7 +62,7 @@ function renderHeader() {
   });
 }
 
-// Fyller sidfoten med länkar, kontaktuppgifter och öppettider
+
 function renderFooter() {
   let footer = document.querySelector("body > footer");
 
