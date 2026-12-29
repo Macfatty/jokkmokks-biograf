@@ -50,7 +50,6 @@ function renderHeader() {
   const toggleButton = document.querySelector(".site-header__toggle");
   const nav = document.querySelector(".site-header__nav");
 
-
   toggleButton.addEventListener("click", function () {
     nav.classList.toggle("site-header__nav--open");
 
@@ -61,7 +60,6 @@ function renderHeader() {
     }
   });
 }
-
 
 function renderFooter() {
   let footer = document.querySelector("body > footer");
