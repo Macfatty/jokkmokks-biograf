@@ -1,12 +1,10 @@
 let rootPath = "";
 let pagesPath = "pages/";
 
-
 if (window.location.pathname.includes("/pages/")) {
   rootPath = "../";
   pagesPath = "";
 }
-
 
 function renderHeader() {
   let header = document.querySelector("body > header");
