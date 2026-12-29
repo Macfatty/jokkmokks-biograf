@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="../css/main.css" />
+        <script src="../js/movie-selection.js" defer></script>
+        <title>Boka biljetter | Jokkmokks Biograf</title>
+    </head>
+    <body>
+        <main>
+            <section class="movie-selection" aria-labelledby="movie-selection-title">
+                <h1 class="movie-selection__title" id="movie-selection-title">Välj film</h1>
+
+                <p class="movie-selection__intro">
+                    Välj en film för att gå vidare med din bokning.
+                </p>
+
+                <div class="movie-grid" id="booking-movie-list"></div>
+
+                <div class="movie-selection__summary">
+                    <p id="selected-movie" aria-live="polite">Ingen film vald</p>
+
+                    <button class="btn btn-primary" id="continue-button" type="button" disabled>
+                        Gå vidare till datum och tid
+                    </button>
+                </div>
+            </section>
+            <section id="showtime-selection" hidden>
+                <h2>Välj datum och tid</h2>
+
+                <p id="showtime-movie"></p>
+
+                <label for="showtime">Välj visning</label>
+                <select id="showtime">
+                    <option value="">Välj datum och tid</option>
+                </select>
+            </section>
+        </main>
+    </body>
+</html>

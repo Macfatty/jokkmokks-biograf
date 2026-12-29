@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="../css/main.css" />
+        <script src="../js/main.js" defer></script>
+        <script src="../js/evenemang.js" defer></script>
+        <title>Evenemang - Jokkmokks Biograf</title>
+    </head>
+    <body>
+        <header>
+            <h1>Jokkmokks Biograf</h1>
+        </header>
+
+        <main class="evenemang">
+            <section class="evenemang__hero">
+                <div class="evenemang__header">
+                    <div>
+                        <h2 class="evenemang__title">Evenemang</h2>
+                        <p class="evenemang__intro">
+                            Upptäck våra specialvisningar utöver det ordinarie programmet. Filtrera
+                            bland klassiker, temakvällar, filmmaraton och barnvagnsbio för att hitta
+                            en visning som passar just dig.
+                        </p>
+                    </div>
+                    <a
+                        href="../index.html"
+                        class="btn btn-secondary evenemang__close"
+                        aria-label="Stäng och gå tillbaka till startsidan"
+                        >&larr; Tillbaka</a
+                    >
+                </div>
+            </section>
+
+            <section class="filter-bar" aria-label="Filtrera evenemang">
+                <button
+                    type="button"
+                    class="filter-bar__tag filter-bar__tag--active"
+                    data-filter="all"
+                >
+                    Alla
+                </button>
+                <button type="button" class="filter-bar__tag" data-filter="Klassiker">
+                    Klassiker
+                </button>
+                <button type="button" class="filter-bar__tag" data-filter="Filmmaraton">
+                    Filmmaraton
+                </button>
+                <button type="button" class="filter-bar__tag" data-filter="Barnvagnsbio">
+                    Barnvagnsbio
+                </button>
+                <button type="button" class="filter-bar__tag" data-filter="Temakvällar">
+                    Temakvällar
+                </button>
+            </section>
+
+            <section class="movie-grid" id="event-list" aria-live="polite"></section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Jokkmokks Biograf</p>
+        </footer>
+    </body>
+</html>
