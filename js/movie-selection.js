@@ -60,14 +60,16 @@ async function loadMovies() {
         const showtimeSelect = document.getElementById("showtime");
 
         showtimeSection.hidden = true;
-
+        showtimeSelect.value = "";
+        showtimeSelect.dispatchEvent(new Event("change"));
         document.getElementById("continue-button").onclick = () => {
           showtimeSection.hidden = false;
 
           document.getElementById("showtime-movie").textContent = movie.title;
 
           showtimeSelect.options.length = 1;
-
+          showtimeSelect.value = "";
+          showtimeSelect.dispatchEvent(new Event("change"));
           movie.showtimes.forEach((show) => {
             const showtime = new Date(`${show.date}T${show.time}`);
 
@@ -75,6 +77,10 @@ async function loadMovies() {
               const option = document.createElement("option");
 
               option.value = `${show.date}-${show.time}-${show.salon}`;
+              option.dataset.movieId = movie.id;
+              option.dataset.date = show.date;
+              option.dataset.time = show.time;
+              option.dataset.salon = show.salon;
               option.textContent = `${show.date} kl. ${show.time} - ${show.salon}`;
 
               showtimeSelect.appendChild(option);
