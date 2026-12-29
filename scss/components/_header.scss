@@ -1,0 +1,105 @@
+@use "../base/variables" as *;
+
+.site-header {
+  background: $color-bg;
+  border-bottom: 1px solid $color-border;
+
+  &__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.75rem 1rem;
+  }
+
+  &__logo {
+    display: inline-flex;
+
+    &:focus-visible {
+      outline: $focus-ring;
+      outline-offset: 3px;
+    }
+  }
+
+  &__logo-image {
+    display: block;
+    height: 40px;
+    width: auto;
+  }
+
+  &__toggle {
+    min-height: 44px;
+    padding: 0 1rem;
+    background: transparent;
+    border: 1px solid $color-border;
+    border-radius: 6px;
+    color: $color-text;
+    font: inherit;
+    font-weight: 500;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: $focus-ring;
+      outline-offset: 3px;
+    }
+  }
+
+  &__nav {
+    display: none;
+    width: 100%;
+
+    &--open {
+      display: block;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__link {
+    display: block;
+    padding: 0.75rem 0;
+    border-top: 1px solid $color-border;
+    color: $color-text;
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover {
+      color: $color-accent;
+    }
+
+    &:focus-visible {
+      outline: $focus-ring;
+      outline-offset: 3px;
+    }
+  }
+
+  @media (min-width: 960px) {
+    &__toggle {
+      display: none;
+    }
+
+    &__nav {
+      display: block;
+      width: auto;
+    }
+
+    &__list {
+      flex-direction: row;
+      gap: 1.5rem;
+    }
+
+    &__link {
+      padding: 0.5rem 0;
+      border-top: none;
+    }
+  }
+}
