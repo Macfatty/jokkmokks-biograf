@@ -166,5 +166,74 @@
     "status": "kommande",
     "premiere": "2027-02-05",
     "showtimes": []
+  },
+  {
+    "id": 14,
+    "title": "Svansjön",
+    "description": "Prins Siegfried och Odette, en prinsessa som förvandlats till en svan av trollkarlen Rothbart och som bara kan befrias genom ett löfte om evig kärlek.",
+    "genre": "Balett",
+    "category": "live",
+    "subCategory": "Balett",
+    "intermission": "20 min",
+    "length": 105,
+    "ageLimit": "Från 11 år",
+    "language": "Utan tal",
+    "poster": "../assets/svansjon.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2027-02-05",
+    "showtimes": [
+      {
+        "date": "2027-02-05",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Nötknäpparen",
+    "description": "Clara får en nötknäppare i julklapp som vid midnatt väcks till liv. Tillsammans besegrar de den ondskefulla Muskungen, varefter nötknäpparen förvandlas till en prins och de beger sig genom en förtrollad vinterskog",
+    "genre": "Balett",
+    "category": "live",
+    "subCategory": "Balett",
+    "intermission": "20 min",
+    "length": 104,
+    "ageLimit": "Från 7 år",
+    "language": "Utan tal",
+    "poster": "../assets/notknapparen.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2027-12-30",
+    "showtimes": [
+      {
+        "date": "2027-12-30",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Giselle",
+    "description": "Den unga Giselle förälskar sig i en man som visar sig vara en förklädd adelsman. När hon upptäcker hans svek dör hon av sorg och blir en del av en övernaturlig värld, där hennes kärlek och förlåtelse sätts på prov.",
+    "genre": "Balett",
+    "category": "live",
+    "subCategory": "Balett",
+    "intermission": "20 min",
+    "length": 101,
+    "ageLimit": "Från 7 år",
+    "language": "Utan tal",
+    "poster": "../assets/giselle.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2027-03-30",
+    "showtimes": [
+      {
+        "date": "2027-03-30",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
   }
 ]
