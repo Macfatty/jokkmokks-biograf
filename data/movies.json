@@ -15,8 +15,8 @@
     "status": "aktuell",
     "premiere": "2026-12-04",
     "showtimes": [
-      { "date": "2026-12-20", "time": "13:00", "salon": "Salong 2" },
-      { "date": "2026-12-26", "time": "11:00", "salon": "Salong 2" }
+      { "date": "2027-03-07", "time": "13:00", "salon": "Salong 2" },
+      { "date": "2027-03-13", "time": "11:00", "salon": "Salong 2" }
     ]
   },
   {
@@ -35,8 +35,8 @@
     "status": "aktuell",
     "premiere": "2026-12-18",
     "showtimes": [
-      { "date": "2026-12-22", "time": "13:00", "salon": "Salong 2" },
-      { "date": "2026-12-27", "time": "15:00", "salon": "Salong 2" }
+      { "date": "2027-03-06", "time": "13:00", "salon": "Salong 2" },
+      { "date": "2027-03-14", "time": "15:00", "salon": "Salong 2" }
     ]
   },
   {
@@ -54,7 +54,7 @@
     "trailer": "https://youtube.com",
     "status": "aktuell",
     "premiere": "2026-12-21",
-    "showtimes": [{ "date": "2026-12-28", "time": "17:30", "salon": "Salong 2" }]
+    "showtimes": [{ "date": "2027-03-15", "time": "17:30", "salon": "Salong 2" }]
   },
   {
     "id": 4,
@@ -72,8 +72,8 @@
     "status": "aktuell",
     "premiere": "2026-12-18",
     "showtimes": [
-      { "date": "2026-12-23", "time": "16:00", "salon": "Salong 2" },
-      { "date": "2026-12-29", "time": "15:00", "salon": "Salong 2" }
+      { "date": "2027-03-10", "time": "16:00", "salon": "Salong 2" },
+      { "date": "2027-03-13", "time": "15:00", "salon": "Salong 2" }
     ]
   },
   {
@@ -92,8 +92,8 @@
     "status": "aktuell",
     "premiere": "2026-12-11",
     "showtimes": [
-      { "date": "2026-12-22", "time": "18:30", "salon": "Salong 1" },
-      { "date": "2026-12-28", "time": "19:00", "salon": "Salong 1" }
+      { "date": "2027-03-09", "time": "18:30", "salon": "Salong 1" },
+      { "date": "2027-03-15", "time": "19:00", "salon": "Salong 1" }
     ]
   },
   {
@@ -112,8 +112,8 @@
     "status": "aktuell",
     "premiere": "2026-12-18",
     "showtimes": [
-      { "date": "2026-12-23", "time": "20:00", "salon": "Salong 1" },
-      { "date": "2026-12-29", "time": "18:00", "salon": "Salong 3" }
+      { "date": "2027-03-10", "time": "20:00", "salon": "Salong 1" },
+      { "date": "2027-03-16", "time": "18:00", "salon": "Salong 3" }
     ]
   },
   {
@@ -131,7 +131,7 @@
     "trailer": "https://youtube.com",
     "status": "aktuell",
     "premiere": "2026-12-21",
-    "showtimes": [{ "date": "2026-12-30", "time": "17:00", "salon": "Salong 3" }]
+    "showtimes": [{ "date": "2027-03-17", "time": "17:00", "salon": "Salong 3" }]
   },
   {
     "id": 8,
