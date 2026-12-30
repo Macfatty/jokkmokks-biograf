@@ -126,3 +126,26 @@
     }
   }
 }
+
+.about__text {
+  a {
+    color: #e6c78b;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    &:visited {
+      color: #e6c78b;
+    }
+  }
+}
+
+.about__map {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+}

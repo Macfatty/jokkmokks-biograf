@@ -817,8 +817,27 @@ h3 {
   .about__text {
     font-size: 1rem;
     line-height: 1.6;
-    }
   }
+}
+.about__text a {
+  color: #e6c78b;
+  text-decoration: none;
+}
+.about__text a:hover {
+  text-decoration: underline;
+}
+.about__text a:visited {
+  color: #e6c78b;
+}
+
+.about__map {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
 .seat-selection {
   max-width: 600px;
   margin: 0 auto 2rem;
