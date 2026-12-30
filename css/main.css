@@ -830,6 +830,14 @@ h3 {
   color: #e6c78b;
 }
 
+.about__map {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
 .seat-selection {
   max-width: 600px;
   margin: 0 auto 2rem;
