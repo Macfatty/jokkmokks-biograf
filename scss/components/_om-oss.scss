@@ -126,3 +126,18 @@
     }
   }
 }
+
+.about__text {
+    a {
+        color: #e6c78b;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+
+        &:visited {
+            color: #e6c78b;
+        }
+    }
+}
