@@ -21,7 +21,6 @@ async function fetchBalletMovies() {
       }
     }
 
-    console.log(balletMovies);
     renderBalletMovies(balletMovies);
   } catch (error) {
     balletListContainer.textContent = "Det gick inte att ladda balettföreställningarna.";
@@ -38,8 +37,6 @@ function renderBalletMovies(movies) {
   }
 
   for (const movie of movies) {
-    console.log(movie.title);
-    console.log(movie.showtimes[0]);
     const card = document.createElement("article");
     card.className = "movie-card";
     const poster = document.createElement("img");

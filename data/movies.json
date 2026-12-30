@@ -351,10 +351,10 @@
     "poster": "../assets/svansjon.jpg",
     "trailer": "https://youtube.com",
     "status": "aktuell",
-    "premiere": "2027-02-05",
+    "premiere": "2027-01-08",
     "showtimes": [
       {
-        "date": "2027-02-05",
+        "date": "2027-01-08",
         "time": "19:00",
         "salon": "Salong 1"
       }
@@ -374,10 +374,10 @@
     "poster": "../assets/notknapparen.jpg",
     "trailer": "https://youtube.com",
     "status": "aktuell",
-    "premiere": "2027-12-30",
+    "premiere": "2027-01-15",
     "showtimes": [
       {
-        "date": "2027-12-30",
+        "date": "2027-01-15",
         "time": "19:00",
         "salon": "Salong 1"
       }
@@ -397,10 +397,10 @@
     "poster": "../assets/giselle.jpg",
     "trailer": "https://youtube.com",
     "status": "aktuell",
-    "premiere": "2027-03-30",
+    "premiere": "2027-01-22",
     "showtimes": [
       {
-        "date": "2027-03-30",
+        "date": "2027-01-22",
         "time": "19:00",
         "salon": "Salong 1"
       }
