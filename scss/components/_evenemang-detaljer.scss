@@ -1,0 +1,145 @@
+@use "../base/variables" as *;
+
+.event-detail {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+
+  &__top {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1.5rem;
+  }
+
+  &__back-btn {
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+
+  &__hero {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    margin-bottom: 2.5rem;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__banner {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid $color-border;
+    display: block;
+  }
+
+  &__header {
+    margin: 0;
+  }
+
+  &__badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    margin-bottom: 0.75rem;
+  }
+
+  &__title {
+    margin: 0 0 0.5rem;
+  }
+
+  &__meta {
+    margin: 0;
+    color: $color-text-secondary;
+  }
+
+  &__description {
+    margin: 1rem 0 0;
+    max-width: 65ch;
+    color: $color-text-secondary;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__box {
+    background-color: $color-surface;
+    border: 1px solid $color-border;
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+
+  &__box-title {
+    margin: 0 0 1rem;
+  }
+
+  &__program-list {
+    margin: 0;
+    padding-left: 1.25rem;
+    color: $color-text-secondary;
+  }
+
+  &__price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $color-accent;
+    margin: 0 0 0.5rem;
+  }
+
+  &__price-note {
+    margin: 0;
+    color: $color-text-secondary;
+  }
+}
+
+.ticket-banner {
+  display: grid;
+  grid-template-columns: 255px 1fr;
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+  overflow: hidden;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+
+  &__image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  &__body {
+    padding: 1.25rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  &__title {
+    margin: 0;
+  }
+
+  &__text {
+    margin: 0;
+    color: $color-text-secondary;
+  }
+}

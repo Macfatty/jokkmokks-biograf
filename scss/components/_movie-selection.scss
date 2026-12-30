@@ -1,0 +1,71 @@
+@use "../base/variables" as *;
+
+.movie-selection {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+
+  &__title {
+    font-family: $font-display;
+    margin-bottom: 1rem;
+  }
+
+  &__intro {
+    margin-bottom: 2rem;
+    color: $color-text-secondary;
+  }
+
+  .movie-card__content .btn {
+    margin-top: auto;
+  }
+
+  &__summary {
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  &__summary p {
+    color: $color-accent;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+#showtime-selection {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  background-color: $color-surface;
+  border-radius: 8px;
+  text-align: center;
+
+  h2 {
+    font-family: $font-display;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    color: $color-accent;
+    margin-bottom: 1rem;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  select {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: $color-bg;
+    color: $color-text;
+    border: 1px solid $color-border;
+    border-radius: 6px;
+    font-family: $font-primary;
+  }
+}

@@ -71,3 +71,60 @@
     }
   }
 }
+.kids-info {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid $color-border;
+
+  &__title {
+    font-family: $font-display;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 1.5rem;
+    color: $color-text;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1.5rem;
+  }
+
+  &__card {
+    background-color: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  &__icon {
+    width: auto;
+    height: 2.5rem;
+    align-self: flex-start;
+    object-fit: contain;
+
+    &--wide {
+      height: 2.1rem;
+      margin-top: 0.2rem;
+      margin-bottom: 0.2rem;
+    }
+  }
+
+  &__card-title {
+    font-family: $font-display;
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin: 0;
+    color: $color-text;
+  }
+
+  &__text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+    color: $color-text-secondary;
+  }
+}

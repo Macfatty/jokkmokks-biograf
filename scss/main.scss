@@ -1,8 +1,14 @@
+@use "base/fonts";
 @use "base/reset";
 @use "base/variables";
 @use "base/global";
 @use "components/header";
 @use "components/footer";
+@use "components/prices";
 @use "components/movie-card";
 @use "components/barnbio";
-@use "components/omOss";
+@use "components/movie-selection";
+@use "components/evenemang";
+@use "components/evenemang-detaljer";
+@use "components/om-oss";
+@use "components/seat-selection";
