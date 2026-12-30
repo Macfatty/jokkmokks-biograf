@@ -631,5 +631,92 @@ h3 {
   .about__text {
     font-size: 1rem;
     line-height: 1.6;
+    }
+  }
+.seat-selection {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  background-color: #1b2836;
+  border-radius: 0.5rem;
+  text-align: center;
+}
+.seat-selection__title {
+  margin-bottom: 0.75rem;
+}
+.seat-selection__screen {
+  width: 85%;
+  margin: 2rem auto;
+  padding: 0.5rem;
+  background-color: #ededef;
+  color: #0b1219;
+  border-radius: 0.25rem;
+  font-weight: 700;
+  letter-spacing: 0.15rem;
+  text-transform: uppercase;
+}
+.seat-selection__grid {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1.5rem auto;
+  overflow-x: auto;
+}
+.seat-selection__seat {
+  min-width: 2.5rem;
+  min-height: 2.75rem;
+  padding: 0.25rem;
+  background-color: #0b1219;
+  color: #ededef;
+  border: 1px solid #94a3b8;
+  border-radius: 0.5rem 0.5rem 0.25rem 0.25rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+.seat-selection__seat:hover:not(:disabled) {
+  background-color: #f2e0b6;
+  color: #0b1219;
+}
+.seat-selection__seat:focus-visible {
+  outline: 2px solid #e5cd9a;
+  outline-offset: -3px;
+}
+.seat-selection__seat--selected {
+  background-color: #e5cd9a;
+  color: #0b1219;
+  border-color: #e5cd9a;
+}
+.seat-selection__seat--occupied {
+  background-color: #2a3a4a;
+  color: #94a3b8;
+  border-color: #2a3a4a;
+  cursor: not-allowed;
+}
+.seat-selection__legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  font-size: 0.9rem;
+}
+.seat-selection #selected-seats {
+  color: #e5cd9a;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+@media (max-width: 48rem) {
+  .seat-selection {
+    padding: 1rem;
+  }
+  .seat-selection__grid {
+    gap: 0.25rem;
+  }
+  .seat-selection__seat {
+    min-width: 2rem;
+    min-height: 2.5rem;
+    font-size: 0.75rem;
   }
 }
