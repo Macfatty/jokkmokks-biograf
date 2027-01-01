@@ -5,13 +5,26 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" href="css/main.css" />
         <script src="js/main.js" defer></script>
+        <script src="js/startsida-filmer.js" defer></script>
         <title>Jokkmokks Biograf</title>
     </head>
     <body>
         <header>
             <h1>Välkommen till Jokkmokks Biograf</h1>
         </header>
-        <main></main>
+        <main>
+            <section class="startsida-filmer" aria-labelledby="startsida-filmer-title">
+                <div class="startsida-filmer__header">
+                    <h2 class="startsida-filmer__title" id="startsida-filmer-title">
+                        Aktuella filmer
+                    </h2>
+                    <a href="pages/filmer.html" class="startsida-filmer__all-link">
+                        Se alla &rarr;
+                    </a>
+                </div>
+                <div class="startsida-filmer__grid" id="startsida-filmer-grid"></div>
+            </section>
+        </main>
         <footer></footer>
     </body>
 </html>
