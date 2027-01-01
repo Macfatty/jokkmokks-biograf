@@ -5,11 +5,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Balett - Jokkmokks Biograf</title>
         <link rel="stylesheet" href="../css/main.css" />
-        <script src="../js/ballet.js" defer></script>
         <script src="../js/main.js" defer></script>
+        <script src="../js/ballet.js" defer></script>
     </head>
     <body>
         <header></header>
+
         <main class="ballet">
             <section class="ballet__hero">
                 <h1 class="ballet__title">Balett</h1>
@@ -26,11 +27,18 @@
                     biljetter i tid för att säkra din plats.
                 </p>
             </section>
+
             <section class="ballet__current">
                 <h2 class="ballet__subtitle">Aktuella föreställningar</h2>
                 <div class="movie-grid" id="current-ballet-list" aria-live="polite"></div>
             </section>
+
+            <section class="ballet__upcoming">
+                <h2 class="ballet__subtitle">Kommande föreställningar</h2>
+                <div class="movie-grid" id="upcoming-ballet-list" aria-live="polite"></div>
+            </section>
         </main>
+
         <footer></footer>
     </body>
 </html>
