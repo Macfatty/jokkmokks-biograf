@@ -1,4 +1,5 @@
 const balletListContainer = document.getElementById("current-ballet-list");
+const upcomingBalletListContainer = document.getElementById("upcoming-ballet-list");
 
 async function fetchBalletMovies() {
   try {
@@ -10,35 +11,42 @@ async function fetchBalletMovies() {
 
     const allMovies = await response.json();
     const balletMovies = [];
+    const upcomingBalletMovies = [];
 
     for (const movie of allMovies) {
-      if (
-        movie.category === "live" &&
-        movie.subCategory === "Balett" &&
-        movie.status === "aktuell"
-      ) {
-        balletMovies.push(movie);
+      if (movie.category === "live" && movie.subCategory === "Balett") {
+        if (movie.status === "aktuell") {
+          balletMovies.push(movie);
+        } else if (movie.status === "kommande") {
+          upcomingBalletMovies.push(movie);
+        }
       }
     }
+    upcomingBalletMovies.sort(function (a, b) {
+      return new Date(a.premiere) - new Date(b.premiere);
+    });
 
-    renderBalletMovies(balletMovies);
+    renderBalletMovies(balletMovies, balletListContainer);
+    renderBalletMovies(upcomingBalletMovies, upcomingBalletListContainer);
   } catch (error) {
     balletListContainer.textContent = "Det gick inte att ladda balettföreställningarna.";
+    upcomingBalletListContainer.textContent = "Det gick inte att ladda kommande föreställningar.";
     console.error(error);
   }
 }
 
-function renderBalletMovies(movies) {
-  balletListContainer.textContent = "";
+function renderBalletMovies(movies, container) {
+  container.textContent = "";
 
   if (movies.length === 0) {
-    balletListContainer.textContent = "Inga aktuella balettföreställningar.";
+    container.textContent = "Inga balettföreställningar att visa.";
     return;
   }
 
   for (const movie of movies) {
     const card = document.createElement("article");
     card.className = "movie-card";
+
     const poster = document.createElement("img");
     poster.className = "movie-card__poster";
     poster.src = movie.poster || "../assets/placeholder.svg";
@@ -64,7 +72,7 @@ function renderBalletMovies(movies) {
     content.appendChild(showtime);
     card.appendChild(poster);
     card.appendChild(content);
-    balletListContainer.appendChild(card);
+    container.appendChild(card);
   }
 }
 
