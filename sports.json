@@ -1,0 +1,51 @@
+[
+    
+    {
+     "id":1,
+     "titel": "Champions league Final",
+     "kategori": "Fotboll",
+     "datum": "2027-01-10",
+     "tid": "18:00",
+     "pris": 150,
+     "bild": "assets/fotboll.jpg",
+     "beskrivning": "Upplev fotboll på stor skärm"
+    },
+
+    {
+     "id":2,
+     "titel": "NBA Final",
+     "kategori": "Basket",
+     "datum": "2027-01-10",
+     "tid": "21:00",
+     "pris": 130,
+     "bild": "assets/basket.jpg",
+     "beskrivning": "Upplev basket på stor skärm"
+    },
+
+    {
+     "id": 3,
+     "titel": "VM i Hockey",
+     "kategori": "Hockey",
+     "datum": "2027-01-09",
+     "tid": "22:00",
+     "pris": 115,
+     "bild": "assets/hockey.jpg",
+     "beskrivning": "Upplev hockey på stor skärm"
+    },
+
+    {
+     "id": 4,
+     "titel": "Monaco GP Formel 1",
+     "kategori": "Motorsport",
+     "datum": "2027-01-12",
+     "tid": "17:00",
+     "pris": 150,
+     "bild": "assets/motorsport.jpg",
+     "beskrivning": "Upplev motorsport på stor skärm"
+    }
+
+]
+
+
+
+
