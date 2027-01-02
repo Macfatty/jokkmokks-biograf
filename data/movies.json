@@ -405,5 +405,74 @@
         "salon": "Salong 1"
       }
     ]
+  },
+  {
+    "id": 17,
+    "title": "Törnrosa",
+    "description": "Prinsessan Aurora drabbas av en förbannelse som får henne att falla i en djup sömn på sin sextonårsdag. Endast en kyss från hennes sanna kärlek kan bryta förtrollningen.",
+    "genre": "Balett",
+    "category": "live",
+    "subCategory": "Balett",
+    "intermission": "20 min",
+    "length": 150,
+    "ageLimit": "Från 7 år",
+    "language": "Utan tal",
+    "poster": "../assets/tornrosa.jpg",
+    "trailer": "https://youtube.com",
+    "status": "kommande",
+    "premiere": "2027-02-19",
+    "showtimes": [
+      {
+        "date": "2027-02-19",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Don Quijote",
+    "description": "Don Quijote ger sig ut på äventyr tillsammans med sin trogna följeslagare Sancho Panza. Under resan möter de Kitri och Basilio, två unga älskande som kämpar för att få vara tillsammans.",
+    "genre": "Balett",
+    "category": "live",
+    "subCategory": "Balett",
+    "intermission": "20 min",
+    "length": 130,
+    "ageLimit": "Från 7 år",
+    "language": "Utan tal",
+    "poster": "../assets/don-quijote.jpg",
+    "trailer": "https://youtube.com",
+    "status": "kommande",
+    "premiere": "2027-02-26",
+    "showtimes": [
+      {
+        "date": "2027-02-26",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Romeo och Julia",
+    "description": "I Verona förälskar sig Romeo och Julia trots den långvariga konflikten mellan deras familjer. Deras förbjudna kärlek leder till en gripande berättelse om passion, lojalitet och tragedi.",
+    "genre": "Balett",
+    "category": "live",
+    "subCategory": "Balett",
+    "intermission": "20 min",
+    "length": 145,
+    "ageLimit": "Från 11 år",
+    "language": "Utan tal",
+    "poster": "../assets/romeo-och-julia.jpg",
+    "trailer": "https://youtube.com",
+    "status": "kommande",
+    "premiere": "2027-03-05",
+    "showtimes": [
+      {
+        "date": "2027-03-05",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
   }
 ]

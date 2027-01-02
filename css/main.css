@@ -924,7 +924,7 @@ h3 {
   max-width: 65ch;
   line-height: 1.6;
 }
-.ballet__current {
+.ballet__current, .ballet__upcoming {
   margin-bottom: 2rem;
 }
 .ballet__subtitle {
