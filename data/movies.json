@@ -15,8 +15,16 @@
     "status": "aktuell",
     "premiere": "2026-12-04",
     "showtimes": [
-      { "date": "2027-03-07", "time": "13:00", "salon": "Salong 2" },
-      { "date": "2027-03-13", "time": "11:00", "salon": "Salong 2" }
+      {
+        "date": "2027-03-07",
+        "time": "13:00",
+        "salon": "Salong 2"
+      },
+      {
+        "date": "2027-03-13",
+        "time": "11:00",
+        "salon": "Salong 2"
+      }
     ]
   },
   {
@@ -35,8 +43,16 @@
     "status": "aktuell",
     "premiere": "2026-12-18",
     "showtimes": [
-      { "date": "2027-03-06", "time": "13:00", "salon": "Salong 2" },
-      { "date": "2027-03-14", "time": "15:00", "salon": "Salong 2" }
+      {
+        "date": "2027-03-06",
+        "time": "13:00",
+        "salon": "Salong 2"
+      },
+      {
+        "date": "2027-03-14",
+        "time": "15:00",
+        "salon": "Salong 2"
+      }
     ]
   },
   {
@@ -54,7 +70,13 @@
     "trailer": "https://youtube.com",
     "status": "aktuell",
     "premiere": "2026-12-21",
-    "showtimes": [{ "date": "2027-03-15", "time": "17:30", "salon": "Salong 2" }]
+    "showtimes": [
+      {
+        "date": "2027-03-15",
+        "time": "17:30",
+        "salon": "Salong 2"
+      }
+    ]
   },
   {
     "id": 4,
@@ -72,8 +94,16 @@
     "status": "aktuell",
     "premiere": "2026-12-18",
     "showtimes": [
-      { "date": "2027-03-10", "time": "16:00", "salon": "Salong 2" },
-      { "date": "2027-03-13", "time": "15:00", "salon": "Salong 2" }
+      {
+        "date": "2027-03-10",
+        "time": "16:00",
+        "salon": "Salong 2"
+      },
+      {
+        "date": "2027-03-13",
+        "time": "15:00",
+        "salon": "Salong 2"
+      }
     ]
   },
   {
@@ -92,8 +122,16 @@
     "status": "aktuell",
     "premiere": "2026-12-11",
     "showtimes": [
-      { "date": "2027-03-09", "time": "18:30", "salon": "Salong 1" },
-      { "date": "2027-03-15", "time": "19:00", "salon": "Salong 1" }
+      {
+        "date": "2027-03-09",
+        "time": "18:30",
+        "salon": "Salong 1"
+      },
+      {
+        "date": "2027-03-15",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
     ]
   },
   {
@@ -112,8 +150,16 @@
     "status": "aktuell",
     "premiere": "2026-12-18",
     "showtimes": [
-      { "date": "2027-03-10", "time": "20:00", "salon": "Salong 1" },
-      { "date": "2027-03-16", "time": "18:00", "salon": "Salong 3" }
+      {
+        "date": "2027-03-10",
+        "time": "20:00",
+        "salon": "Salong 1"
+      },
+      {
+        "date": "2027-03-16",
+        "time": "18:00",
+        "salon": "Salong 3"
+      }
     ]
   },
   {
@@ -131,7 +177,13 @@
     "trailer": "https://youtube.com",
     "status": "aktuell",
     "premiere": "2026-12-21",
-    "showtimes": [{ "date": "2027-03-17", "time": "17:00", "salon": "Salong 3" }]
+    "showtimes": [
+      {
+        "date": "2027-03-17",
+        "time": "17:00",
+        "salon": "Salong 3"
+      }
+    ]
   },
   {
     "id": 8,
@@ -187,7 +239,13 @@
       "10:30 – Foajén öppnar med barnvagnsparkering och kaffe",
       "11:00 – Filmvisning med dämpat ljud och svag salongsbelysning"
     ],
-    "showtimes": [{ "date": "2027-01-14", "time": "11:00", "salon": "Salong 2" }]
+    "showtimes": [
+      {
+        "date": "2027-01-14",
+        "time": "11:00",
+        "salon": "Salong 2"
+      }
+    ]
   },
   {
     "id": 11,
@@ -214,7 +272,13 @@
       "19:15 – Del 3: Konungens återkomst till Kebnekaise",
       "23:36 - Avslutning"
     ],
-    "showtimes": [{ "date": "2027-01-23", "time": "10:30", "salon": "Salong 3" }]
+    "showtimes": [
+      {
+        "date": "2027-01-23",
+        "time": "10:30",
+        "salon": "Salong 3"
+      }
+    ]
   },
   {
     "id": 12,
@@ -235,8 +299,13 @@
       "18:45 – Kort introduktion om filmens bakgrund och restaurering",
       "19:00 – Filmvisning: Jokkmokk 1942"
     ],
-
-    "showtimes": [{ "date": "2027-02-02", "time": "19:00", "salon": "Salong 1" }]
+    "showtimes": [
+      {
+        "date": "2027-02-02",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
   },
   {
     "id": 13,
@@ -260,6 +329,81 @@
       "19:20 – 80-talsquiz i salongen med chans att vinna biobiljetter",
       "20:00 – Filmvisning: Tillbaka till 1985"
     ],
-    "showtimes": [{ "date": "2027-02-13", "time": "20:00", "salon": "Salong 3" }]
+    "showtimes": [
+      {
+        "date": "2027-02-13",
+        "time": "20:00",
+        "salon": "Salong 3"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Svansjön",
+    "description": "Prins Siegfried och Odette, en prinsessa som förvandlats till en svan av trollkarlen Rothbart och som bara kan befrias genom ett löfte om evig kärlek.",
+    "genre": "Balett",
+    "category": "live",
+    "subCategory": "Balett",
+    "intermission": "20 min",
+    "length": 105,
+    "ageLimit": "Från 11 år",
+    "language": "Utan tal",
+    "poster": "../assets/svansjon.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2027-01-08",
+    "showtimes": [
+      {
+        "date": "2027-01-08",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Nötknäpparen",
+    "description": "Clara får en nötknäppare i julklapp som vid midnatt väcks till liv. Tillsammans besegrar de den ondskefulla Muskungen, varefter nötknäpparen förvandlas till en prins och de beger sig genom en förtrollad vinterskog",
+    "genre": "Balett",
+    "category": "live",
+    "subCategory": "Balett",
+    "intermission": "20 min",
+    "length": 104,
+    "ageLimit": "Från 7 år",
+    "language": "Utan tal",
+    "poster": "../assets/notknapparen.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2027-01-15",
+    "showtimes": [
+      {
+        "date": "2027-01-15",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Giselle",
+    "description": "Den unga Giselle förälskar sig i en man som visar sig vara en förklädd adelsman. När hon upptäcker hans svek dör hon av sorg och blir en del av en övernaturlig värld, där hennes kärlek och förlåtelse sätts på prov.",
+    "genre": "Balett",
+    "category": "live",
+    "subCategory": "Balett",
+    "intermission": "20 min",
+    "length": 101,
+    "ageLimit": "Från 7 år",
+    "language": "Utan tal",
+    "poster": "../assets/giselle.jpg",
+    "trailer": "https://youtube.com",
+    "status": "aktuell",
+    "premiere": "2027-01-22",
+    "showtimes": [
+      {
+        "date": "2027-01-22",
+        "time": "19:00",
+        "salon": "Salong 1"
+      }
+    ]
   }
 ]

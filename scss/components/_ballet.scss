@@ -1,0 +1,32 @@
+@use "../base/variables" as *;
+
+.ballet {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+
+  &__hero {
+    margin-bottom: 2rem;
+  }
+
+  &__title {
+    font-family: $font-display;
+    color: $color-text;
+    margin-bottom: 1rem;
+  }
+
+  &__text {
+    color: $color-text-secondary;
+    max-width: 65ch;
+    line-height: 1.6;
+  }
+
+  &__current {
+    margin-bottom: 2rem;
+  }
+
+  &__subtitle {
+    font-family: $font-display;
+    margin-bottom: 1.5rem;
+  }
+}

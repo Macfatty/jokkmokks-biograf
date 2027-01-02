@@ -906,6 +906,32 @@ h3 {
     font-size: 0.75rem;
   }
 }
+.ballet {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.ballet__hero {
+  margin-bottom: 2rem;
+}
+.ballet__title {
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  color: #ededef;
+  margin-bottom: 1rem;
+}
+.ballet__text {
+  color: #94a3b8;
+  max-width: 65ch;
+  line-height: 1.6;
+}
+.ballet__current {
+  margin-bottom: 2rem;
+}
+.ballet__subtitle {
+  font-family: "Roboto Condensed", "Roboto", sans-serif;
+  margin-bottom: 1.5rem;
+}
+
 .startsida-filmer {
   max-width: 1200px;
   margin: 0 auto;
