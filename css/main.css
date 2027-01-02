@@ -976,3 +976,31 @@ h3 {
   outline: 2px solid #e5cd9a;
   outline-offset: -2px;
 }
+
+.hero {
+  padding: 4rem 0;
+  background-color: #1b2836;
+  background-image: url("../assets/norrsken-bild.png");
+  background-size: cover;
+  background-position: top;
+}
+.hero__content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+.hero__title {
+  margin: 0 0 3rem;
+  font-size: 32px;
+}
+.hero__button {
+  border-radius: 8px;
+}
+@media (min-width: 768px) {
+  .hero {
+    padding: 8rem 0;
+  }
+  .hero__title {
+    font-size: 48px;
+  }
+}

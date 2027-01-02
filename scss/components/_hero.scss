@@ -1,0 +1,32 @@
+@use "../base/variables" as *;
+
+.hero {
+  padding: 4rem 0;
+  background-color: $color-surface;
+  background-image: url("../assets/norrsken-bild.png");
+  background-size: cover;
+  background-position: top;
+
+  &__content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  &__title {
+    margin: 0 0 3rem;
+    font-size: 32px;
+  }
+
+  &__button {
+    border-radius: 8px;
+  }
+
+  @media (min-width: 768px) {
+    padding: 8rem 0;
+
+    &__title {
+      font-size: 48px;
+    }
+  }
+}
